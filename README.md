@@ -14,6 +14,7 @@
   <a href="https://jamesjulier.github.io/esp32c5-spectrum/#firmware"><b>Flash a board</b></a> ·
   <a href="#how-to-use-it">How to use it</a> ·
   <a href="https://github.com/jamesjulier/esp32c5-spectrum-cardputer"><b>CardputerZero app</b></a> ·
+  <a href="https://github.com/jamesjulier/esp32c5-spectrum-tab5"><b>Tab5 app</b></a> ·
   <a href="docs/technical.md">Technical notes</a>
 </p>
 
@@ -86,6 +87,13 @@ Got an **M5Stack CardputerZero**? Install the native companion app from
 **[jamesjulier/esp32c5-spectrum-cardputer](https://github.com/jamesjulier/esp32c5-spectrum-cardputer)**
 (or use share code **`C5SP`** in the CardputerZero AppStore) and plug your ESP32-C5 board straight
 into the side USB port for a pocket analyser with a keyboard.
+
+### 5. Or plug it into an M5Stack Tab5
+
+Got an **M5Stack Tab5**? Install the native app from
+**[jamesjulier/esp32c5-spectrum-tab5](https://github.com/jamesjulier/esp32c5-spectrum-tab5)**
+and plug your ESP32-C5 board into its USB-A port. You get the whole thing on a 5-inch touchscreen:
+every band at once, a channel scorecard, and pinch to zoom.
 
 ## What you're looking at
 
